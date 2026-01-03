@@ -1,0 +1,60 @@
+.bgImg{
+    background-image: url('../image/LMC_20240411_153701_🌈Color\ boost\ By\ By\ Light\ Editz\ \(1\).jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 500px;
+}
+.description{
+    width: 240px;
+    border: 10px solid rgb(138, 167, 177);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 150px 300px;
+    box-shadow: 10px 20px 10px 5px rgb(118, 153, 153);
+}
+div a {
+    color: mediumorchid;
+    text-decoration: none;
+}
+
+ul{
+    color: peru;
+}
+ol{
+    color: aquamarine;
+    border: 10px solid lightgray;
+    width: 200px;
+    text-align: center;
+    border-radius: 20px;
+    
+}
+span{
+    display: block;
+    border: 20px solid purple;
+    width: 200px;
+    border-radius: 10px;
+    text-align: center;
+}
+em{
+    display: block;
+    border: 20px solid lightsalmon;
+    width: 400px;
+    border-radius: 20px;
+    text-align: center;
+}
+input[type="password"]{
+    color: aqua;
+}
+input[type="email"]{
+    color: white;
+    background-color: black;
+}
+input[type="submit"]{
+    color: orangered;
+    cursor: pointer;
+    padding: 10px;
+    background-color: aquamarine;
+    border: none;
+    border-radius: 10px;
+}
